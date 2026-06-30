@@ -1,0 +1,38 @@
+1 DSA -1000 concepts 
+2 System design - 1000 concepts
+3 core java - 1000 concepts 
+4 spring boot - 1000 concepts
+5 genAI developer - 1000 concepts 
+
+
+patterns 
+1. Two Pointers (Converging, Fast/Slow, In-place Ops)
+2. Sliding Window (Fixed & Variable Size, Monotonic Window)
+3. Prefix Sums & Difference Arrays
+4. Merge Intervals & Interval Scheduling
+5. Binary Search (Array, Answer, Condition, Rotated)
+6. Sorting-Based Patterns
+7. Backtracking (Subsets, Permutations, N-Queens, Word Search)
+8. Divide & Conquer (Recursion, Mergesort, Quickselect)
+9. Dynamic Programming (1D, 2D, Knapsack, LIS, Range/Interval DP)
+10. Greedy (Earliest Deadline, Interval, Task Scheduling, Stock Buy/Sell)
+11. Graph Traversal (BFS, DFS, Connected Components, Topological Sort)
+12. Graph Shortest Path (Dijkstra, Bellman-Ford, BFS on Unweighted)
+13. Union-Find / Disjoint Set
+14. Tree Traversal (BFS, DFS, LCA, Serialization)
+15. Heap & Priority Queue (Top K, Kth Largest, Median, K-way Merge)
+16. Stack & Monotonic Stack (Valid Parentheses, Next Greater Element, Histogram Area)
+17. Queue & Monotonic Queue
+18. Hashmap/Frequency Counting & Grouping
+19. Expression Evaluation (RPN, Two Stacks)
+20. Linked List Techniques (In-place Reversal, Merge, Cycle Detection)
+21. Trie (Prefix Trees for String Matching)
+22. Bit Manipulation (XOR, Set Bits, Masks)
+23. String Manipulation (Palindromes, Anagrams, Atoi, String Matching)
+24. Array & Matrix Manipulation (Rotation, Spiral, Set Matrix Zeroes)
+25. Kth Element Patterns (QuickSelect, Heap, Median of Arrays)
+26. Top K Frequent Elements
+27. Graph Design (LRU Cache, Twitter Feed, Rate Limiter)
+28. Catalan Number Patterns (Unique BSTs, Parentheses Generation)
+29. Product Except Self & Prefix/Suffix Products
+30. Range Query/Data Structures (Segment Tree, Binary Indexed Tree)

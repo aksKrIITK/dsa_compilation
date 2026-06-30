@@ -1,0 +1,9 @@
+quotation
+1 header- upload quote and alignment of progress bar 
+2 z value in 3 mode 
+3 form word in new new line manual 
+4 upload page - manual entry , date in bottom strip , arrow in continue 
+5 manual quote review page - quotation date mandatory , sequence of fields , date logo in field , drop down in city state , currency , bootm strip - continue to item and arrow 
+6 zustand handle 
+7 lineitem - on buyer side - uom is missing , attachment in buyer,   seller side -exact match , in document remove replace , 3rd step in progress , double line  , bottom strip - running subtotal , continue to pricing , item selected , 
+8 submit page - /unit and not uom , on back refill is required , heading-final pricing , packaging cost , submit quote , doble line in filed , 
